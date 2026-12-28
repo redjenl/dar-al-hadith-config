@@ -1,1 +1,1 @@
-{"versionCode":5,"versionName":"1.4-test","apkUrl":"https://github.com/redjenl/dar-al-hadith-config/releases/download/v1.4-test/dar-al-hadith-1.4-test.apk","notes":"Bugrapporten gaan nu automatisch naar Sentry."}
+{"versionCode":6,"versionName":"1.5-test","apkUrl":"https://github.com/redjenl/dar-al-hadith-config/releases/download/v1.5-test/dar-al-hadith-1.5-test.apk","notes":"Fix: app opende niet (lifecycle)."}
