@@ -1,1 +1,1 @@
-{"versionCode":6,"versionName":"1.5-test","apkUrl":"https://github.com/redjenl/dar-al-hadith-config/releases/download/v1.5-test/dar-al-hadith-1.5-test.apk","notes":"Fix: app opende niet (lifecycle)."}
+{"versionCode": 7, "versionName": "1.6-test", "apkUrl": "https://github.com/redjenl/dar-al-hadith-config/releases/download/v1.6-test/dar-al-hadith-1.6-test.apk", "notes": "Audit-fix: versies gelijkgetrokken, meldingen na herstart."}
